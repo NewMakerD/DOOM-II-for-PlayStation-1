@@ -51,12 +51,12 @@ untested.
   a sprite cache bug with the same symptoms, so mode 0 (the default) should now work on POPS too -
   reports welcome.
 
-## Easy on old drives
+## Easy on old CD drives
 
 The data is split into packs: a common pack (status bar, menus, weapons, common sounds - read once
 at start-up), one pack per level and packs for the screens (title, intermission, finale, cast, demos).
 A level pack is one sequential read of about 1-1.5 MB when the level starts: geometry and sprites go
-to RAM, textures to VRAM, sounds and the song's instruments to the SPU. **After that the drive motor
+to RAM, textures to VRAM, sounds and the song's instruments to the SPU. **After that the CD drive motor
 stops, and there is no disc access at all during play**: the music is not streamed (no CD-DA or XA),
 the SPU synthesizes it from samples. The disc is read again only between levels, for the
 intermission and finale screens and when a game is loaded.
